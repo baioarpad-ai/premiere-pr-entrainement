@@ -1,0 +1,172 @@
+{
+ "date_longue": "23 novembre 2026",
+ "date_courte": "23/11/2026",
+ "participants": "Arpad Baio, Jessy Coudert, Alexandre Metayer, Enzo Berrafato, Olivier Boivin",
+ "absents": "",
+ "debrief": [
+  "<b>Dysfonctionnement Nantes</b> : 4 chariots gaz commandés en pneus non marquants ; la région n'a pas fourni le bon matériel la veille. Solution d'urgence avec KGS, facturée en minoration sur les télescopiques pour ne pas pénaliser GL.",
+  "<b>Matériel non conforme</b> : matériel livré par une agence non présentable à un client événementiel ; remplacement obtenu après escalade auprès de la hiérarchie.",
+  "<b>Cadre Noir (étape Reims)</b> : rouleau en panne avant la répétition générale ; la région Nord a envoyé un technicien en un quart d'heure.",
+  "<b>Salon Event</b> : contact avec le responsable des événements sportifs d'EV Live et rencontre d'Idriss Benatsu, nouveau directeur commercial de Kiloutou Signalisation (commerciaux rattachés directement à lui).",
+  "<b>Congés payés</b> : l'échéance du vendredi 20 novembre pour le planning n'a pas été respectée."
+ ],
+ "dossiers": [
+  [
+   "GL Events",
+   "Réservation des 2 Genie Z45 à annuler : le client final a retenu un loueur local (Eurelev). Olivier Cost valide (réactivité démontrée). Nacelles ciseaux Skyjack 6 m identifiées pour l'Expo (8 m : contraintes de poids). Rendez-vous d'Arpad avec Jules Konga, de retour chez GL Events."
+  ],
+  [
+   "Main Square",
+   "Demande reçue (modules et engins de levage, beaucoup de chariots). L'an dernier, offre globale un peu moins chère que Loxam."
+  ],
+  [
+   "Cadre Noir de Saumur",
+   "Besoins mis à jour reçus pour l'étape de Tours (avec Louis Fougeron) ; le client demande le devis. Étape finale à Lyon ensuite."
+  ],
+  [
+   "Fédération Française de Motocyclisme",
+   "Projet d'accord tarifaire pour les 1 200 moto-clubs. Pas de BFA, PLV ni gratuité la première année. Le principe du questionnaire reste à valider par la Fédération."
+  ],
+  [
+   "EV Live",
+   "Ancien litige de 10 000 € (Rhône-Alpes) dépassé ; relations rétablies, rencontres à venir."
+  ],
+  [
+   "CAPM (Cannes)",
+   "Solde impayé de 10 000 € à régler avec Nathalie et Tamara. Partenariat possible, avec un projet d'ouverture de site à Lyon."
+  ],
+  [
+   "Championnats du monde de cyclisme / JO 2030",
+   "Réponses aux appels d'offres en cours ; remises de type partenariat soumises au contrôle de gestion."
+  ]
+ ],
+ "personnes": {
+  "AB": "Arpad Baio",
+  "JC": "Jessy Coudert",
+  "AM": "Alexandre Metayer",
+  "EB": "Enzo Berrafato",
+  "OB": "Olivier Boivin"
+ },
+ "plan": {
+  "largeurs": [
+   0.17,
+   0.24,
+   0.13,
+   0.46
+  ],
+  "colonnes": [
+   {
+    "name": "Demain midi",
+    "highlight": true,
+    "cards": [
+     {
+      "text": "Remplir le planning des congés payés",
+      "owners": [
+       "JC",
+       "EB"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "À chaque devis",
+    "highlight": false,
+    "cards": [
+     {
+      "text": "Joindre la fiche technique, valider les machines par écrit",
+      "owners": [
+       "JC",
+       "EB",
+       "OB"
+      ]
+     },
+     {
+      "text": "Passer par Idriss Benatsu (Signalisation)",
+      "owners": [
+       "Équipe"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Fin d'an",
+    "highlight": false,
+    "cards": [
+     {
+      "text": "Rencontrer EV Live",
+      "owners": [
+       "AM"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "À planifier",
+    "highlight": false,
+    "cards": [
+     {
+      "text": "Noter les dysfonctionnements ; annuler les 2 Genie Z45",
+      "owners": [
+       "AB"
+      ]
+     },
+     {
+      "text": "Main Square (besoins, tarifs), offre Cadre Noir",
+      "owners": [
+       "AM",
+       "JC",
+       "OB"
+      ]
+     },
+     {
+      "text": "Questionnaire FFM, préchiffrage au contrôle gestion",
+      "owners": [
+       "AM",
+       "OB"
+      ]
+     },
+     {
+      "text": "CAPM : suivre l'ouverture du site de Lyon",
+      "owners": [
+       "OB"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kpi": {
+  "mois": "novembre 2026",
+  "mois_court": "novembre",
+  "date_lecture": "23/11/2026",
+  "objectifs": [
+   {
+    "label": "Nouveaux clients",
+    "value": 4,
+    "target": 10
+   },
+   {
+    "label": "Nouveaux events",
+    "value": 13,
+    "target": 14
+   },
+   {
+    "label": "CA devis",
+    "value": 21,
+    "target": 182,
+    "unit": "K€"
+   }
+  ],
+  "primes": "0 %",
+  "devis": {
+   "envoyes": 11,
+   "relances": 2,
+   "arrets_loc": 14,
+   "retard_relance": 1,
+   "retard_validation": 2,
+   "departs_moins_3j": 4,
+   "departs_3_14j": 5,
+   "departs_14j_plus": 6
+  }
+ }
+}
