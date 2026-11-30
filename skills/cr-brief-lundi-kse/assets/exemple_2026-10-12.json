@@ -1,0 +1,54 @@
+{
+  "date_longue": "12 octobre 2026",
+  "date_courte": "12/10/2026",
+  "participants": "Arpad Baio, Jessy Coudert, Alexandre Metayer, Enzo Berrafato",
+  "absents": "Olivier Boivin",
+  "debrief": [
+    "<b>Activité GL Events</b> : activité globale calme, avec une baisse des demandes constatée depuis la mi-juillet (contre un mois de juin très fort). Dossiers validés : XXL Nantes (nouveau contact, deux demandes) ; signatures de 8 000 € (Agrecco) et 16 000 € (dossier XXL).",
+    "<b>Suivi SoR</b> : le tableau est resté bloqué sur les objectifs de septembre, sans visibilité sur octobre.",
+    "<b>Astreinte ODM 2026</b> : aucun problème ni aucune demande recensés sur le week-end ; vérification téléphonique prévue pour exclure un problème non signalé.",
+    "<b>Facturation BAPS (Paris Sud)</b> : nombreuses factures récupérées la semaine dernière ; Module enverra les siennes sous 24 h ; difficultés côté Signa (client sans dépassement sur leur périmètre).",
+    "<b>Cas positif</b> : client <span backColor=\"#FFC800\"><b>2JS Concept</b></span>, avec un CA triplé par rapport aux années précédentes malgré les réticences de la région."
+  ],
+  "dossiers": [
+    ["Naval Group", "Demande de Benoit Moissé : modification de planning et proposition tarifaire pour 4 mâts d'éclairage classiques."],
+    ["Fête de l'Humanité", "Débrief prévu cet après-midi. Suivi des pannes et prolongations de contrats à compléter (surcoûts chiffrés ou non, ligne par ligne) pour la facturation globale."],
+    ["BAPS (Paris Sud)", "Modifications à traiter via les responsables opérationnels (validé par Arpad) ; factures en cours de rassemblement."],
+    ["Cadre Noir de Saumur", "Devis lancés avec la région Centre, sur la base du tour précédent (sans dumpers au montage). VG Event attend la validation des devis par le client final."],
+    ["Fêtes Maritimes de l'Ouest", "Appel d'offres : énergie et éclairage regroupés dans le même lot ; prix des tours d'éclairage attendus pour compléter le tableau."],
+    ["Pitchwork Festival", "Demande de modules spéciaux dans un mois ; pas de réponse des contacts depuis vendredi. Repas prévu en novembre avec les organisateurs pour anticiper l'année prochaine."],
+    ["GL Events", "Rendez-vous déjà organisé avec Yan Michelet (Arpad et Olivier) pour faire le point sur la baisse d'activité."]
+  ],
+  "personnes": {"AB": "Arpad Baio", "JC": "Jessy Coudert", "AM": "Alexandre Metayer", "EB": "Enzo Berrafato", "OB": "Olivier Boivin"},
+  "plan": {
+    "largeurs": [0.25, 0.20, 0.21, 0.34],
+    "colonnes": [
+      {"name": "Ce matin", "highlight": true, "cards": [
+        {"text": "Mettre à jour le SoR (données d'octobre), dès la fin de la réunion", "owners": ["AB"]},
+        {"text": "Envoyer la proposition tarifaire Naval Group (4 mâts d'éclairage)", "owners": ["JC"]},
+        {"text": "Transmettre les prix d'éclairage pour l'AO des Fêtes Maritimes de l'Ouest", "owners": ["AM"]}]},
+      {"name": "Cet après-midi", "highlight": true, "cards": [
+        {"text": "Compléter le tableau de suivi : pannes, réparations, coûts (débrief Fête de l'Humanité)", "owners": ["JC", "EB"]}]},
+      {"name": "Cette semaine", "highlight": false, "cards": [
+        {"text": "Rassembler les factures et préparer le dossier final client, avant la fin de semaine", "owners": ["JC"]}]},
+      {"name": "À planifier", "highlight": false, "cards": [
+        {"text": "Appeler Cécile pour vérifier l'astreinte ODM 2026", "owners": ["EB"]},
+        {"text": "Établir les devis Cadre Noir de Saumur (réservation ferme, pas en devis)", "owners": ["AB", "JC", "AM"]},
+        {"text": "Planifier le Kickoff auprès de la région Centre", "owners": ["AB"]},
+        {"text": "Porter les retours positifs à Olivier Boivin (Devco)", "owners": ["AB"]}]}
+    ]
+  },
+  "kpi": {
+    "mois": "octobre 2026",
+    "mois_court": "octobre",
+    "date_lecture": "12/10/2026",
+    "objectifs": [
+      {"label": "Nouveaux clients", "value": 2, "target": 10},
+      {"label": "Nouveaux events", "value": 10, "target": 14},
+      {"label": "CA devis", "value": 20, "target": 164, "unit": "K€"}
+    ],
+    "primes": "0 %",
+    "devis": {"envoyes": 38, "relances": 0, "arrets_loc": 11, "retard_relance": 24, "retard_validation": 0,
+              "departs_moins_3j": 2, "departs_3_14j": 5, "departs_14j_plus": 8}
+  }
+}
