@@ -33,6 +33,20 @@ Ce skill transforme les notes automatiques du brief hebdomadaire en un CR de 2 p
 
 6. **Conclure par les points à vérifier** : ce qui vient d'une interprétation (rattachement des « dont en retard », échéances absentes, noms douteux dans la transcription), en quelques lignes, sans compliments.
 
+7. **Proposer l'envoi du mail** : dès que l'utilisateur a validé le CR (corrections faites), lui proposer d'envoyer le mail ci-dessous. Ne pas l'envoyer sans son accord ; s'il accepte, créer le brouillon Gmail (ou l'envoyer s'il le demande), PDF joint, signature Gmail incluse.
+   - À : Jessy Coudert (jcoudert@kiloutou.fr), Enzo Berrafato (eberrafato@kiloutou.fr), Olivier Boivin (oboivin@kiloutou.fr), Alexandre Metayer (ametayer@kiloutou.fr)
+   - Objet : `CR Brief du Lundi JJ/MM`
+   - Corps :
+     ```
+     Bonjour à tous,
+
+     Vous trouverez ci-joint le compte-rendu de notre brief du lundi JJ/MM.
+
+     Je reste à votre disposition pour tout complément d'information.
+
+     Bonne journée et bonne semaine,
+     ```
+
 ## Structure du CR (ne pas modifier sans demande)
 
 Titre : « Compte rendu » (Inter Light 20, noir) / « Brief du lundi » (Inter Black 60, noir) / date au format `12 octobre 2026` (Inter Light 14, noir). Puis entité, participants, absent.
