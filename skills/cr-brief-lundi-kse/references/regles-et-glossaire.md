@@ -14,6 +14,8 @@ La transcription Gemini déforme les noms. Corrections validées par Arpad :
 | Tour (événement / astreinte) | Tours |
 | Louis (DCR) | Louis Fougeron (DCR) |
 | Réy le Prince / Reynald Le Prince (Kenéo) | Rémi Leprince (Kenéo) |
+| All Expo | Hall Expo |
+| Michael Ernou (GL) | Mickael Ernoult (GL Events) |
 
 Équipe et initiales : AB Arpad Baio (responsable KSE), JC Jessy Coudert, AM Alexandre Metayer, EB Enzo Berrafato, OB Olivier Boivin. Si un autre nom paraît douteux (« Agnies », « Rcho », « éclaid »), ne pas le deviner : le reformuler ou l'omettre, puis le signaler.
 Ajouter ici toute nouvelle correction demandée par l'utilisateur.
